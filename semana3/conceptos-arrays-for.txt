@@ -1,47 +1,50 @@
 Conceptos básicos de arrays, for y for...of – Semana 3 Día 4
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Martin Smith Lopez Murcia
+Fecha: 09 de mayo de 2026
+Nombre de la rama: Martin_Lopez_Murcia
 
 Responde con tus propias palabras.
 
 1. ¿Qué es un array en JavaScript?
 
-Respuesta:
+Respuesta: son listas que se utilizan para guardar datos
 
 2. ¿Para qué sirve guardar varios datos en un array?
 
-Respuesta:
+Respuesta: para tener un mejor manejo y organización de esa información
 
 3. ¿Qué tipo de información comunitaria podría guardarse en un array?
 
-Respuesta:
+Respuesta: Propuestas, actividades comunitarias y mensajes
 
 4. ¿Qué hace un for tradicional?
 
-Respuesta:
+Respuesta: recorre toda la lista elemento por elemento varias veces, como si fuera un ciclo while
 
 5. ¿Qué representa la variable i en un for tradicional?
 
-Respuesta:
+Respuesta: representa los intentos de un contador
 
 6. ¿Qué significa .length?
 
-Respuesta:
+Respuesta: muestra cuantos datos tenemos en la lista 
 
 7. ¿Qué hace for...of?
 
-Respuesta:
+Respuesta: recorre toda la lista de principio a fin
 
 8. ¿Qué diferencia inicial encuentras entre for y for...of?
 
-Respuesta:
+Respuesta: que for es mas complejo pero se tiene mas control de la lista
 
 9. ¿Qué hace el comando npm run revisar?
 
-Respuesta:
+Respuesta: ejecuta el archivo array-básico en la terminal por medio de un json
 
 10. ¿Cómo puede ayudar un array organizado a la participación ciudadana?
 
-Respuesta:
+Respuesta: ayuda a manejar y organizar la información de una forma mas sencilla y clara, esto hace que no 
+se pierda información o se vuelva confusa, haciendo que las propuestas y participaciones en actividades se agá de 
+una mejor manera, lo cual conlleva a que las personas se sientan escuchadas y seguras, y así se sienten motivados
+a seguir participando en mas actividades ciudadana. 

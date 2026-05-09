@@ -1,6 +1,6 @@
 const mensajes = [
     "Invitación a reunión comunitaria",
-    "Aviso sin fecha confirmada",
+    "Aviso con fecha confirmada",
     "Convocatoria con lugar y hora definidos",
     "Mensaje que debe revisarse antes de publicar"
   ]

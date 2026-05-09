@@ -1,8 +1,9 @@
 Reflexión sobre listas y participación – Semana 3 Día 4
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Martin Smith Lopez Murcia
+Fecha: 09 de mayo de 2026
+Nombre de la rama: Martin_Lopez_Murcia
+
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -18,4 +19,10 @@ En tu respuesta menciona al menos dos de estas ideas:
 - confianza
 - lenguaje claro
 
-Respuesta:
+Respuesta: Es importante organizar la información comunitaria en listas por que así es mucho
+mas fácil tener un control de la información, evitando información confusa o errónea que pueda
+ocasionar mal entendidos en la comunidad. También es importante al momento llevar un seguimiento
+de la información proporcionada, para poder brindar información clara, precisa y transparente, 
+para que la comunidad no sienta que no son escuchados y se pueda generar una confianza con la comunidad.
+Al tener una comunidad informada y que sientan que sus ideas son escuchadas, es mas fácil que haiga una
+participación ciudadana.
